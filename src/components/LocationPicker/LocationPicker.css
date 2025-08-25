@@ -1,0 +1,100 @@
+/* Estilos para el modal del mapa */
+.location-picker-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.location-picker-container {
+  background: white;
+  border-radius: 0.5rem;
+  width: 100%;
+  max-width: 64rem;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.location-picker-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.location-picker-instructions {
+  padding: 1rem;
+  background-color: #eff6ff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.location-picker-map {
+  flex: 1;
+  position: relative;
+}
+
+.location-picker-info {
+  padding: 1rem;
+  border-top: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+}
+
+.location-picker-buttons {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.location-picker-button {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.location-picker-button-primary {
+  background-color: #2563eb;
+  color: white;
+}
+
+.location-picker-button-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.location-picker-button-secondary {
+  background-color: #d1d5db;
+  color: #374151;
+}
+
+.location-picker-button-secondary:hover {
+  background-color: #9ca3af;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  .location-picker-container {
+    height: 90vh;
+    margin: 0.5rem;
+  }
+  
+  .location-picker-modal {
+    padding: 0.5rem;
+  }
+  
+  .location-picker-buttons {
+    flex-direction: column;
+  }
+}

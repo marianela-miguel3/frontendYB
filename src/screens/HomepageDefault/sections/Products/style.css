@@ -1,0 +1,186 @@
+.cotizar-check {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  background-color: white;
+}
+
+.mobile-shop-header {
+  padding: 16px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+}
+
+.carousel-control {
+  cursor: pointer;
+}
+
+.chevron-left {
+  width: 16px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vector-2 {
+  font-size: 24px;
+  color: #333;
+}
+
+.content {
+  padding: 28px 16px;
+  background-color: white;
+}
+
+.section-title-wrapper {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #333;
+  text-align: center;
+}
+
+.product {
+  background-color: #fef7e5;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.container {
+  width: 100%;
+}
+
+.row-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.col-md-2 {
+  width: 100%;
+}
+
+.rectangle {
+  width: 100%;
+  height: 169px;
+  background-color: #ddd;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+}
+
+.h-2 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  text-align: center;
+}
+
+.h-section-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  text-align: center;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.form {
+  padding: 28px 16px 160px;
+}
+
+.main-content {
+  margin-bottom: 32px;
+}
+
+.text-wrapper-8 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 4px;
+}
+
+.p {
+  font-size: 12px;
+  color: #333;
+  margin: 0;
+}
+
+.input {
+  margin-bottom: 16px;
+}
+
+.title {
+  margin-bottom: 8px;
+}
+
+.form-control {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.input-form-control,
+.input-form-control-2,
+.email-wrapper {
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  padding: 16px;
+}
+
+.email {
+  font-size: 14px;
+  color: #666;
+}
+
+.check-2 {
+  margin-bottom: 24px;
+}
+
+.row-3 {
+  display: flex;
+  gap: 20px;
+  margin-top: 8px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ion-attach {
+  margin-top: 16px;
+}
+
+.vector-3 {
+  font-size: 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cotizar-check {
+    max-width: 100%;
+  }
+  
+  .content,
+  .form {
+    padding: 20px 16px;
+  }
+}
+
+/* Breadcrumb step icon styles */
+.step-icon {
+  width: 20px; /* Adjust size as needed */
+  height: auto; /* Maintain aspect ratio */
+  margin-right: 8px; /* Space between icon and text */
+}

@@ -1,0 +1,219 @@
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+:root {
+  --colorbackgroundblack: rgba(23, 23, 23, 1);
+  --colorbackgroundlight-yellow: rgba(255, 247, 224, 1);
+  --colorbackgroundprimary: rgba(254, 254, 254, 1);
+  --colorbackgroundsecondary: rgba(250, 250, 250, 1);
+  --colorbackgroundyellow-85: rgba(255, 201, 56, 0.85);
+  --colorstrokegray: rgba(207, 207, 207, 1);
+  --colorstrokered: rgba(168, 0, 0, 1);
+  --colortextprimary-text: rgba(41, 43, 50, 1);
+  --colortextsecondary-text: rgba(99, 99, 99, 1);
+  --colortextwhite: rgba(243, 243, 243, 1);
+  --desktop-button-text-desktop-font-family: "Montserrat", Helvetica;
+  --desktop-button-text-desktop-font-size: 14px;
+  --desktop-button-text-desktop-font-style: normal;
+  --desktop-button-text-desktop-font-weight: 700;
+  --desktop-button-text-desktop-letter-spacing: 0.20000000298023224px;
+  --desktop-button-text-desktop-line-height: 28px;
+  --desktop-h1-desktop-font-family: "Montserrat", Helvetica;
+  --desktop-h1-desktop-font-size: 58px;
+  --desktop-h1-desktop-font-style: normal;
+  --desktop-h1-desktop-font-weight: 800;
+  --desktop-h1-desktop-letter-spacing: 0.20000000298023224px;
+  --desktop-h1-desktop-line-height: 80px;
+  --desktop-h2-desktop-font-family: "Montserrat", Helvetica;
+  --desktop-h2-desktop-font-size: 40px;
+  --desktop-h2-desktop-font-style: normal;
+  --desktop-h2-desktop-font-weight: 700;
+  --desktop-h2-desktop-letter-spacing: 0.20000000298023224px;
+  --desktop-h2-desktop-line-height: 57px;
+  --desktop-h3-desktop-font-family: "Montserrat", Helvetica;
+  --desktop-h3-desktop-font-size: 24px;
+  --desktop-h3-desktop-font-style: normal;
+  --desktop-h3-desktop-font-weight: 700;
+  --desktop-h3-desktop-letter-spacing: 0.10000000149011612px;
+  --desktop-h3-desktop-line-height: 32px;
+  --desktop-h4-desktop-font-family: "Montserrat", Helvetica;
+  --desktop-h4-desktop-font-size: 20px;
+  --desktop-h4-desktop-font-style: normal;
+  --desktop-h4-desktop-font-weight: 500;
+  --desktop-h4-desktop-letter-spacing: 0.20000000298023224px;
+  --desktop-h4-desktop-line-height: 30px;
+  --desktop-h5-desktop-font-family: "Montserrat", Helvetica;
+  --desktop-h5-desktop-font-size: 16px;
+  --desktop-h5-desktop-font-style: normal;
+  --desktop-h5-desktop-font-weight: 700;
+  --desktop-h5-desktop-letter-spacing: 0.10000000149011612px;
+  --desktop-h5-desktop-line-height: 24px;
+  --desktop-h6-desktop-font-family: "Montserrat", Helvetica;
+  --desktop-h6-desktop-font-size: 14px;
+  --desktop-h6-desktop-font-style: normal;
+  --desktop-h6-desktop-font-weight: 600;
+  --desktop-h6-desktop-letter-spacing: 0.20000000298023224px;
+  --desktop-h6-desktop-line-height: 24px;
+  --light-background-color: rgba(255, 255, 255, 1);
+  --mobile-body-font-family: "Montserrat", Helvetica;
+  --mobile-body-font-size: 14px;
+  --mobile-body-font-style: normal;
+  --mobile-body-font-weight: 400;
+  --mobile-body-letter-spacing: 0px;
+  --mobile-body-line-height: normal;
+  --mobile-bold-font-family: "Montserrat", Helvetica;
+  --mobile-bold-font-size: 14px;
+  --mobile-bold-font-style: normal;
+  --mobile-bold-font-weight: 600;
+  --mobile-bold-letter-spacing: 0px;
+  --mobile-bold-line-height: normal;
+  --mobile-button-text-mobile-font-family: "Montserrat", Helvetica;
+  --mobile-button-text-mobile-font-size: 16px;
+  --mobile-button-text-mobile-font-style: normal;
+  --mobile-button-text-mobile-font-weight: 700;
+  --mobile-button-text-mobile-letter-spacing: 0.20000000298023224px;
+  --mobile-button-text-mobile-line-height: 24px;
+  --mobile-h1-mobile-font-family: "Montserrat", Helvetica;
+  --mobile-h1-mobile-font-size: 36px;
+  --mobile-h1-mobile-font-style: normal;
+  --mobile-h1-mobile-font-weight: 800;
+  --mobile-h1-mobile-letter-spacing: 0.4000000059604645px;
+  --mobile-h1-mobile-line-height: 45px;
+  --mobile-h2-mobile-font-family: "Montserrat", Helvetica;
+  --mobile-h2-mobile-font-size: 28px;
+  --mobile-h2-mobile-font-style: normal;
+  --mobile-h2-mobile-font-weight: 600;
+  --mobile-h2-mobile-letter-spacing: 0.20000000298023224px;
+  --mobile-h2-mobile-line-height: 30px;
+  --mobile-h3-mobile-font-family: "Montserrat", Helvetica;
+  --mobile-h3-mobile-font-size: 16px;
+  --mobile-h3-mobile-font-style: normal;
+  --mobile-h3-mobile-font-weight: 500;
+  --mobile-h3-mobile-letter-spacing: 0.20000000298023224px;
+  --mobile-h3-mobile-line-height: 20px;
+  --mobile-helper-text-font-family: "Montserrat", Helvetica;
+  --mobile-helper-text-font-size: 12px;
+  --mobile-helper-text-font-style: normal;
+  --mobile-helper-text-font-weight: 400;
+  --mobile-helper-text-letter-spacing: 0px;
+  --mobile-helper-text-line-height: 20px;
+  --mobile-link-mobile-font-family: "Montserrat", Helvetica;
+  --mobile-link-mobile-font-size: 16px;
+  --mobile-link-mobile-font-style: normal;
+  --mobile-link-mobile-font-weight: 500;
+  --mobile-link-mobile-letter-spacing: 0.20000000298023224px;
+  --mobile-link-mobile-line-height: 20px;
+}
+
+:root {
+  --animate-spin: spin 1s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-fade-up {
+  animation: fade-up 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-marquee {
+  animation: marquee var(--duration) infinite linear;
+}
+
+.animate-marquee-vertical {
+  animation: marquee-vertical var(--duration) linear infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 8s infinite;
+}
+
+.animate-spin {
+  animation: var(--animate-spin);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes image-glow {
+  0% {
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.74, 0.25, 0.76, 1);
+  }
+
+  10% {
+    opacity: 0.7;
+    animation-timing-function: cubic-bezier(0.12, 0.01, 0.08, 0.99);
+  }
+
+  to {
+    opacity: 0.4;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes shimmer {
+  0%,
+  90%,
+  to {
+    background-position: calc(-100% - var(--shimmer-width)) 0;
+  }
+
+  30%,
+  60% {
+    background-position: calc(100% + var(--shimmer-width)) 0;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate(0);
+  }
+
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  0% {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
